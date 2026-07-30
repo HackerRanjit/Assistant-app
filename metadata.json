@@ -1,0 +1,6 @@
+{
+  "name": "Mera Assistant",
+  "description": "Offline Hinglish/Hindi AI Voice Assistant for setting alarms, notes, reminders, calling, and smart answers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
